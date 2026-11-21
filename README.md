@@ -4,7 +4,7 @@
   <img src="https://media.tenor.com/J6xeNjc2CfMAAAAi/duck-dancing-transparent-duck.gif" width="55"/>
 </h1>
 
-[![typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=F0713F&vCenter=true&width=640&lines=backend+em+Node.js+%2F+TypeScript+%2F+NestJS;desktop+nativo+em+C%23+%2F+.NET+8+%2F+WinUI+3;e+um+n%C3%BAcleo+em+Rust+quando+precisa+ser+r%C3%A1pido)](https://github.com/lbss9)
+[![typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=F0713F&vCenter=true&width=640&lines=backend+em+Node.js+%2F+TypeScript+%2F+NestJS;desktop+nativo+em+C%23+%2F+.NET+8+%2F+WinUI+3;e+um+n%C3%BAcleo+em+Rust+quando+precisa+ser+r%C3%A1pido)](https://github.com/trupper9)
 
 Desenvolvedor backend. Passo a maior parte do tempo em **Node.js e TypeScript** (NestJS, Fastify, filas, Postgres),
 e a outra parte construindo **apps nativos para Windows em C#/.NET** e um pouco de **Rust** onde a performance manda.
@@ -13,9 +13,9 @@ Gosto de regra de negócio bagunçada virando sistema claro. De janela sem borda
 na primeira. Café do lado é opcional, mas recomendado.
 
 ```console
-luan@lbss9:~$ neofetch
+luan@trupper9:~$ neofetch
 
-        ▄▄▄▄▄▄▄▄▄▄▄▄        luan@lbss9
+        ▄▄▄▄▄▄▄▄▄▄▄▄        luan@trupper9
       ▄██████████████▄      ------------------------------------
      ████  ██████  ████     OS         Windows 11
      ████  ██████  ████     Shell      pwsh · bash
@@ -35,7 +35,7 @@ luan@lbss9:~$ neofetch
 <tr>
 <td colspan="2" valign="top">
 
-### 🐈 [PostCat](https://github.com/lbss9/postcat)
+### 🐈 [PostCat](https://github.com/trupper9/postcat)
 
 Cliente de API para desktop, **leve e local-first**: sem conta, sem nuvem, coleções e histórico ficam na sua máquina.
 Motor HTTP em **Rust** (reqwest + rustls), casca em **Tauri 2**, interface em **React + TypeScript**.
@@ -51,15 +51,15 @@ Motor HTTP em **Rust** (reqwest + rustls), casca em **Tauri 2**, interface em **
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-[![release](https://img.shields.io/github/v/release/lbss9/postcat?style=flat-square&color=F0713F&label=release)](https://github.com/lbss9/postcat/releases/latest)
-[![last commit](https://img.shields.io/github/last-commit/lbss9/postcat?style=flat-square&color=F0713F&label=last%20commit)](https://github.com/lbss9/postcat/commits/main)
+[![release](https://img.shields.io/github/v/release/trupper9/postcat?style=flat-square&color=F0713F&label=release)](https://github.com/trupper9/postcat/releases/latest)
+[![last commit](https://img.shields.io/github/last-commit/trupper9/postcat?style=flat-square&color=F0713F&label=last%20commit)](https://github.com/trupper9/postcat/commits/main)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 📡 [Lumenhop](https://github.com/lbss9/lumenhop)
+### 📡 [Lumenhop](https://github.com/trupper9/lumenhop)
 
 Monitor de ping silencioso para Windows. Um flyout acrílico no canto da tela mostra, num relance, se o que importa está no ar.
 
@@ -68,12 +68,12 @@ Monitor de ping silencioso para Windows. Um flyout acrílico no canto da tela mo
 - Bandeja do sistema, auto-update via Velopack
 - pt-BR e inglês · Windows 10/11
 
-[![release](https://img.shields.io/github/v/release/lbss9/lumenhop?style=flat-square&color=2EE6C7&label=release)](https://github.com/lbss9/lumenhop/releases/latest)
+[![release](https://img.shields.io/github/v/release/trupper9/lumenhop?style=flat-square&color=2EE6C7&label=release)](https://github.com/trupper9/lumenhop/releases/latest)
 
 </td>
 <td width="50%" valign="top">
 
-### 📺 [Beamcast](https://github.com/lbss9/Beamcast)
+### 📺 [Beamcast](https://github.com/trupper9/Beamcast)
 
 Salas de compartilhamento de tela self-hosted e cifradas de ponta a ponta. Projeto de estudo sobre captura, codecs e transmissão em tempo real.
 
@@ -82,14 +82,14 @@ Salas de compartilhamento de tela self-hosted e cifradas de ponta a ponta. Proje
 - AES-256-GCM: o host nunca vê o conteúdo
 - Presets até 2160p/120fps, reconexão automática
 
-[![release](https://img.shields.io/github/v/release/lbss9/Beamcast?style=flat-square&color=FF4D6D&label=release)](https://github.com/lbss9/Beamcast/releases/latest)
+[![release](https://img.shields.io/github/v/release/trupper9/Beamcast?style=flat-square&color=FF4D6D&label=release)](https://github.com/trupper9/Beamcast/releases/latest)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🐙 [OctoWatch](https://github.com/lbss9/OctoWatch)
+### 🐙 [OctoWatch](https://github.com/trupper9/OctoWatch)
 
 Feed de Actions, PRs, branches e commits dos seus repositórios, direto do desktop. Um único núcleo em Rust, uma interface nativa por sistema.
 
@@ -103,7 +103,7 @@ Feed de Actions, PRs, branches e commits dos seus repositórios, direto do deskt
 </td>
 <td width="50%" valign="top">
 
-### 🎮 [VirtualGameCard](https://github.com/lbss9/VirtualGameCard)
+### 🎮 [VirtualGameCard](https://github.com/trupper9/VirtualGameCard)
 
 Backend em C#/.NET 10 para compra e entrega de gift cards digitais, com um microserviço de pagamento separado.
 
@@ -112,14 +112,14 @@ Backend em C#/.NET 10 para compra e entrega de gift cards digitais, com um micro
 - Compra idempotente, webhook com HMAC, transações
 - Pagamentos em AWS Lambda + SQS, deploy em Render + Neon
 
-[demo](https://lbss9.github.io/VirtualGameCardFrontend/) · [frontend](https://github.com/lbss9/VirtualGameCardFrontend) · [payment service](https://github.com/lbss9/VirtualGameCardPaymentService)
+[demo](https://trupper9.github.io/VirtualGameCardFrontend/) · [frontend](https://github.com/trupper9/VirtualGameCardFrontend) · [payment service](https://github.com/trupper9/VirtualGameCardPaymentService)
 
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-### 💬 [ChatIn](https://github.com/lbss9/ChatIn)
+### 💬 [ChatIn](https://github.com/trupper9/ChatIn)
 
 Chat em tempo real full stack: autenticação completa, conversas diretas e grupos, perfil editável com badges e marcações.
 
@@ -142,13 +142,13 @@ Chat em tempo real full stack: autenticação completa, conversas diretas e grup
 ## Atividade
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lbss9/lbss9/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lbss9/lbss9/output/github-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/lbss9/lbss9/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trupper9/trupper9/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/trupper9/trupper9/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/trupper9/trupper9/output/github-snake.svg" />
 </picture>
 
-<a href="https://github.com/lbss9">
-  <img src="https://streak-stats.demolab.com?user=lbss9&theme=dark&hide_border=true&background=00000000&ring=F0713F&fire=F0713F&currStreakLabel=F0713F&locale=pt_BR&date_format=j%20M%5B%20Y%5D" alt="streak" />
+<a href="https://github.com/trupper9">
+  <img src="https://streak-stats.demolab.com?user=trupper9&theme=dark&hide_border=true&background=00000000&ring=F0713F&fire=F0713F&currStreakLabel=F0713F&locale=pt_BR&date_format=j%20M%5B%20Y%5D" alt="streak" />
 </a>
 
 <br/>
@@ -161,5 +161,5 @@ Chat em tempo real full stack: autenticação completa, conversas diretas e grup
 <p align="center">
   <sub><i>"The only way to learn a new programming language is by writing programs in it."</i> — Dennis Ritchie</sub>
   <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=lbss9&color=F0713F&style=flat-square&label=visitas" alt="visitas" />
+  <img src="https://komarev.com/ghpvc/?username=trupper9&color=F0713F&style=flat-square&label=visitas" alt="visitas" />
 </p>
