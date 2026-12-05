@@ -71,11 +71,7 @@ Salas de compartilhamento de tela self-hosted e cifradas de ponta a ponta. Proje
 
 <img src="assets/toast-atividade.svg" width="504" alt="Atividade" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trupper9/trupper9/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/trupper9/trupper9/output/github-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/trupper9/trupper9/output/github-snake.svg" />
-</picture>
+<img src="assets/contributions.svg" width="100%" alt="Calendário de contribuições em blocos, com uma ovelha comendo a grama" />
 
 <a href="https://github.com/trupper9">
   <img src="https://streak-stats.demolab.com?user=trupper9&theme=dark&hide_border=true&background=00000000&ring=6DBB44&fire=6DBB44&currStreakLabel=6DBB44&locale=pt_BR&date_format=j%20M%5B%20Y%5D" alt="streak" />
