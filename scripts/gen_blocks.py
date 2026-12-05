@@ -71,6 +71,16 @@ def svg(w, h, css, body, scale=4):
     )
 
 
+ACUTE, TILDE, CIRC, CEDILLA = ["00010", "00100"], ["01101", "10110"], ["00100", "01010"], ["00100", "01000"]
+# letra acentuada -> (letra base, desenho do acento, linha onde o acento comeca)
+ACCENTS = {
+    **{ch: (base, ACUTE, -3) for ch, base in zip("ÁÉÍÓÚ", "AEIOU")},
+    **{ch: (base, TILDE, -3) for ch, base in zip("ÃÕ", "AO")},
+    **{ch: (base, CIRC, -3) for ch, base in zip("ÂÊÔ", "AEO")},
+    "Ç": ("C", CEDILLA, 7),
+}
+
+
 def text(s, x, y, scale, fill, shadow="#000000"):
     """Texto na fonte 5x7; a sombra fica um pixel abaixo e a direita."""
     out = []
@@ -80,7 +90,10 @@ def text(s, x, y, scale, fill, shadow="#000000"):
             continue
 
         for i, ch in enumerate(s):
-            for row, bits in enumerate(FONT[ch].split()):
+            base, mark, first = ACCENTS.get(ch, (ch, [], 0))
+            rows = list(enumerate(FONT[base].split())) + [(first + n, bits) for n, bits in enumerate(mark)]
+
+            for row, bits in rows:
                 for col, bit in enumerate(bits):
                     if bit == "1":
                         out.append(rect(x + dx + (i * 6 + col) * scale, y + dy + row * scale, scale, scale, color))
@@ -207,7 +220,7 @@ def header():
         color = rnd.choice(["#ff5a5a", "#ffe95a", "#ffffff"])
         body.append(rect(x, GROUND - 2, 1, 2, "#3f7d24") + rect(x - 1, GROUND - 4, 3, 2, color))
 
-    body.append(text("OLA, EU SOU O", 10, 11, 1, "#ffffff", "#2a4a6b"))
+    body.append(text("OLÁ, EU SOU O", 10, 11, 1, "#ffffff", "#2a4a6b"))
     body.append(text("LUAN", 10, 23, 4, "#ffffff", "#2a4a6b"))
     body.append(rect(14 + text_width("LUAN", 4), 23, 4, 28, "#ffffff", ' class="cur"'))
     body.append(text("BACKEND / DESKTOP / RUST", 10, 58, 1, "#fff36b", "#2a4a6b"))
@@ -270,7 +283,7 @@ def inventory():
     keys = "".join(f"{100 * i / steps:.2f}%{{transform:translate({(i % COLS) * SLOT}px,{(i // COLS) * SLOT}px)}}"
                    for i in range(steps))
     css = f"@keyframes sel{{{keys}}}.sel{{animation:sel {steps * 0.7:.1f}s steps(1) infinite}}"
-    body = [bevel(0, 0, W, H, "#c6c6c6", "#ffffff", "#555555"), text("INVENTARIO", PAD + 1, 5, 1, "#404040", None)]
+    body = [bevel(0, 0, W, H, "#c6c6c6", "#ffffff", "#555555"), text("INVENTÁRIO", PAD + 1, 5, 1, "#404040", None)]
 
     for i, (label, color) in enumerate(ITEMS):
         x, y = PAD + (i % COLS) * SLOT, TOP + (i // COLS) * SLOT
