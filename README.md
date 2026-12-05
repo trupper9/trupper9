@@ -61,6 +61,22 @@ Salas de compartilhamento de tela self-hosted e cifradas de ponta a ponta. Proje
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 📸 [Captura](https://github.com/trupper9/Captura)
+
+Prints rápidos para Windows: aperte Print Screen, escolha a área e pronto. Nativo, leve e em um único `.exe` de 500 KB.
+
+- C++20 + Win32, Direct2D e DirectComposition
+- Ao soltar o mouse, o print já está na área de transferência
+- Miniatura animada no canto da tela, que dá para arrastar como PNG para qualquer programa
+- Fica na bandeja e detecta conflito de atalho com outros apps de captura
+
+[![release](https://img.shields.io/github/v/release/trupper9/Captura?style=flat-square&color=6DBB44&label=release)](https://github.com/trupper9/Captura/releases/latest)
+
+</td>
+</tr>
 </table>
 
 <img src="assets/toast-ferramentas.svg" width="504" alt="Ferramentas" />
