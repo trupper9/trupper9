@@ -48,22 +48,6 @@ Gerenciador de downloads para Windows: rápido, leve e integrado ao navegador.
 </td>
 <td width="50%" valign="top">
 
-### 📺 [Beamcast](https://github.com/trupper9/Beamcast)
-
-Salas de compartilhamento de tela self-hosted e cifradas de ponta a ponta. Projeto de estudo sobre captura, codecs e transmissão em tempo real.
-
-- WinUI 3 + .NET 8; host em ASP.NET Core (Docker)
-- Captura na GPU, H.264/HEVC por hardware, áudio por processo
-- AES-256-GCM: o host nunca vê o conteúdo
-- Presets até 2160p/120fps, reconexão automática
-
-[![release](https://img.shields.io/github/v/release/trupper9/Beamcast?style=flat-square&color=FF4D6D&label=release)](https://github.com/trupper9/Beamcast/releases/latest)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
 ### 📸 [Captura](https://github.com/trupper9/Captura)
 
 Prints rápidos para Windows: aperte Print Screen, escolha a área e pronto. Nativo, leve e em um único `.exe` de 500 KB.
