@@ -28,6 +28,7 @@ FONT = {
     "6": "01110 10000 11110 10001 10001 10001 01110", "7": "11111 00001 00010 00100 00100 00100 00100",
     "8": "01110 10001 10001 01110 10001 10001 01110", "9": "01110 10001 10001 01111 00001 00001 01110",
     " ": "00000 00000 00000 00000 00000 00000 00000", ",": "00000 00000 00000 00000 00000 00100 01000",
+    "'": "00100 00100 00000 00000 00000 00000 00000",
     ".": "00000 00000 00000 00000 00000 00000 00100", "!": "00100 00100 00100 00100 00100 00000 00100",
     "#": "01010 01010 11111 01010 11111 01010 01010", "+": "00000 00100 00100 11111 00100 00100 00000",
     "-": "00000 00000 00000 11111 00000 00000 00000", "/": "00001 00001 00010 00100 01000 10000 10000",
@@ -220,7 +221,7 @@ def header():
         color = rnd.choice(["#ff5a5a", "#ffe95a", "#ffffff"])
         body.append(rect(x, GROUND - 2, 1, 2, "#3f7d24") + rect(x - 1, GROUND - 4, 3, 2, color))
 
-    body.append(text("OLÁ, EU SOU O", 10, 11, 1, "#ffffff", "#2a4a6b"))
+    body.append(text("HI, I'M", 10, 11, 1, "#ffffff", "#2a4a6b"))
     body.append(text("LUAN", 10, 23, 4, "#ffffff", "#2a4a6b"))
     body.append(rect(14 + text_width("LUAN", 4), 23, 4, 28, "#ffffff", ' class="cur"'))
     body.append(text("BACKEND / DESKTOP / RUST", 10, 58, 1, "#fff36b", "#2a4a6b"))
@@ -254,7 +255,7 @@ def toast(name, icon, title):
         rect(0, 0, W, H, "#000000") + rect(1, 1, W - 2, H - 2, "#555555")
         + rect(2, 2, W - 4, H - 4, "#212121")
         + f'<g class="bob">{runs(grid, pal, 9, 9)}</g>'
-        + text("NOVO PROGRESSO!", 28, 5, 1, "#fff36b", None)
+        + text("ADVANCEMENT MADE!", 28, 5, 1, "#fff36b", None)
         + text(title, 28, 17, 1, "#ffffff", None)
     )
     (OUT / name).write_text(svg(W, H, css, f'<g class="in">{body}</g>', 3), encoding="utf-8")
@@ -283,7 +284,7 @@ def inventory():
     keys = "".join(f"{100 * i / steps:.2f}%{{transform:translate({(i % COLS) * SLOT}px,{(i // COLS) * SLOT}px)}}"
                    for i in range(steps))
     css = f"@keyframes sel{{{keys}}}.sel{{animation:sel {steps * 0.7:.1f}s steps(1) infinite}}"
-    body = [bevel(0, 0, W, H, "#c6c6c6", "#ffffff", "#555555"), text("INVENTÁRIO", PAD + 1, 5, 1, "#404040", None)]
+    body = [bevel(0, 0, W, H, "#c6c6c6", "#ffffff", "#555555"), text("INVENTORY", PAD + 1, 5, 1, "#404040", None)]
 
     for i, (label, color) in enumerate(ITEMS):
         x, y = PAD + (i % COLS) * SLOT, TOP + (i // COLS) * SLOT
@@ -308,7 +309,7 @@ HEART = [".KK.KK.", "KRrKRRK", "KRRRRRK", "KRRRRRK", ".KRRRK.", "..KRK..", "...K
 def hud():
     W, H = 300, 34
     level = "4"  # anos no GitHub (desde 2022)
-    label = "NO GITHUB DESDE 2022"
+    label = "ON GITHUB SINCE 2022"
     css = ("@keyframes beat{0%{transform:translateY(0)}50%{transform:translateY(-1px)}}"
            + "".join(f".h{i}{{animation:beat 1.2s steps(1) {i * 0.08:.2f}s infinite}}" for i in range(10))
            + "@keyframes xp{0%{transform:scaleX(.15)}100%{transform:scaleX(.8)}}"
@@ -332,9 +333,9 @@ def hud():
 def main():
     OUT.mkdir(exist_ok=True)
     header()
-    toast("toast-projetos.svg", "pickaxe", "O QUE ESTOU CONSTRUINDO")
-    toast("toast-ferramentas.svg", "chest", "FERRAMENTAS")
-    toast("toast-atividade.svg", "torch", "ATIVIDADE")
+    toast("toast-projects.svg", "pickaxe", "WHAT I'M BUILDING")
+    toast("toast-tools.svg", "chest", "TOOLS")
+    toast("toast-activity.svg", "torch", "ACTIVITY")
     inventory()
     hud()
     print("ok ->", OUT)

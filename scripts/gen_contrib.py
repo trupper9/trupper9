@@ -25,7 +25,7 @@ LEVELS = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2, "THIRD_QUARTILE"
 # (cor do bloco, cor do salpico)
 BLOCKS = [("#6b4329", "#7a4e31"), ("#3f7d24", "#4c8f2c"), ("#55992f", "#63ab38"), ("#6dbb44", "#7fcf52"),
           ("#8fe05a", "#a8f070")]
-MONTHS = ["JAN", "FEV", "MAR", "ABR", "MAI", "JUN", "JUL", "AGO", "SET", "OUT", "NOV", "DEZ"]
+MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
 CELL, STEP, LEFT, TOP = 8, 9, 6, 16
 SECONDS_PER_CELL = 0.16
 
@@ -87,7 +87,7 @@ def main():
         ".chew{animation:chew .32s steps(1) infinite}"
     )
     sheep = runs(SHEEP_BODY, SHEEP_PAL) + f'<g class="chew">{runs(SHEEP_HEAD, SHEEP_PAL, 12, 0)}</g>'
-    label = f"{calendar['totalContributions']} CONTRIBUIÇÕES NO ÚLTIMO ANO"
+    label = f"{calendar['totalContributions']} CONTRIBUTIONS IN THE LAST YEAR"
     body.append("".join(eaten))
     body.append(text(label, W - LEFT - text_width(label, 1), H - 11, 1, "#8fe05a", "#000000"))
     body.append(f'<g class="walk">{sheep}</g>')
