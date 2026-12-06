@@ -50,9 +50,9 @@ A download manager for Windows: fast, lightweight and integrated with the browse
 
 ### 📸 [Captura](https://github.com/trupper9/Captura)
 
-Quick screenshots for Windows: press Print Screen, pick the area and you are done. Native, lightweight and a single 500 KB `.exe`.
+Quick screenshots for Windows: press Print Screen, pick the area and you are done. Native, lightweight and GPU-composited.
 
-- C++20 + Win32, Direct2D e DirectComposition
+- C++20 + WinUI 3, Direct2D and DirectComposition
 - The moment you release the mouse, the screenshot is on the clipboard
 - Animated thumbnail in the corner of the screen, which you can drag as a PNG into any program
 - Lives in the tray and detects shortcut conflicts with other screenshot apps
